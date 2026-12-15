@@ -1,3 +1,4 @@
+import { baylor } from "./baylor";
 import { davis, tatum } from "./features";
 
 export const categories = ["News", "Rumors", "Draft", "Analytics"] as const;
@@ -26,6 +27,7 @@ export const stories: Story[] = [
     sections: tatum,
     sources: [cup, ["ESPN · Cup final play-by-play","https://www.espn.com/nba/playbyplay/_/gameId/401909456"], ["ESPN · Brooklyn play-by-play","https://www.espn.com/nba/playbyplay/_/gameId/401910098"], ["NBA · Official final box score", "https://statsdmz.nba.com/pdfs/20261211/20261211_SASBOS.pdf"], nets],
   },
+  baylor,
   {
     slug: "anthony-davis", title: "How real is the Anthony Davis talk in Boston?", category: "Rumors", art: "davis", date: "Dec 15, 2026", label: "Reported interest",
     intro: "One report puts Boston among five teams interested in Davis. Here’s what changed and which part of the price I’d refuse to pay.",
@@ -104,9 +106,8 @@ export const stories: Story[] = [
 ];
 
 export const covers = [
-  {story: stories[0], lines: ["The Tatum", "Effect"]},
-  {story: stories[1], lines: ["Davis to", "Boston?"]},
-  {story: stories[6], lines: ["Closing", "Time"]},
+  {story: stories[0], lines: ["The Tatum", "Effect."]},
+  {story: baylor, lines: ["Four Fives", "for No. 55"]},
 ];
 
 export const storyUrl = (story: Story) => "/celtics/story/" + story.slug;

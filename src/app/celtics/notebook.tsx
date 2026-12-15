@@ -2,11 +2,13 @@ import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import players from "./players.json";
 import picks from "./picks.json";
+import edition from "./edition.json";
+import {dateLabel} from "./day";
 
 export function AtAGlance() {
   return <section className="block glance">
     <div>
-      <small>Today’s number · Dec 15</small>
+      <small>Game file · Dec 14</small>
       <h2>43 assists</h2>
       <p>Boston made 49 shots against Washington. Only six came without an assist. The Celtics hadn’t passed their way to that many baskets since February 1990.</p>
       <Link className="more" href="/celtics/story/white-wizards">How White started it <ArrowRight size={15}/></Link>
@@ -30,16 +32,16 @@ export function AtAGlance() {
 export function Morning() {
   return <section className="morning">
     <div>
-      <small>Ferry’s morning report · Dec 15, 2026</small>
-      <h2>Boston wakes up in first.</h2>
-      <p>Six straight league wins for Boston and four straight losses for Philly. The Cup final makes it seven Celtics wins on the floor, but only six count in the standings.</p>
-      <a className="more" href="https://www.nba.com/news/starting-5-december-15-2026" target="_blank" rel="noreferrer">Around the East <ArrowUpRight size={16}/></a>
+      <small>Morning shootaround · {dateLabel}</small>
+      <h2>{edition.title}</h2>
+      <p>{edition.notes[0].text}</p>
+      <Link className="more" href="/celtics/morning">Read all five notes <ArrowRight size={16}/></Link>
     </div>
     <div className="morningLinks">
       {[
-        ["roster","Roster","George or White? It depends on the timeline."],
+        ["games","Game center","Matchups, turning points and fan grades"],
         ["draft","2027 mock","Condon, Tanner and all 60 picks"],
-        ["rumors","Trade watch","The Davis report and the Sabonis math"],
+        ["war-room","War room","Build a trade and test the money"],
       ].map(([path,tag,label])=><Link key={path} href={"/celtics/"+path}><div><small>{tag}</small>{label}</div><ArrowRight size={18}/></Link>)}
     </div>
   </section>;

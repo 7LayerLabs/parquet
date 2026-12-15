@@ -1,3 +1,6 @@
+import { Debate, FavoriteSpot } from "./fans";
+import { Explore } from "./daily";
+import edition from "./edition.json";
 import Cover from "./cover";
 import { AtAGlance, Morning } from "./notebook";
 import { Cards, Heading } from "./cards";
@@ -14,10 +17,6 @@ export default async function Home() {
       <div className="wrap">
         <div className="front">
           <Cover />
-          <section className="headlines">
-            <Heading link="news" text="View all">The Latest</Heading>
-            <Cards items={stories.slice(1, 4)} digest />
-          </section>
         </div>
         <div className="front second">
           <section>
@@ -31,6 +30,9 @@ export default async function Home() {
           <StatStory />
         </section>
         <AtAGlance />
+        <Explore/>
+        <Debate initial={edition.debate}/>
+        <FavoriteSpot/>
       </div>
     </>
   );

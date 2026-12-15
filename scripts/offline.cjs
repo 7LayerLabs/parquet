@@ -9,7 +9,7 @@ for (const f of fs.readdirSync('public/celtics',{recursive:true})){
  assets['/celtics/'+f.replaceAll('\\','/')]=file('public/celtics/'+f,f.endsWith('svg')?'image/svg+xml':f.endsWith('ttf')?'font/ttf':'image/webp');
 }
 const reset='@font-face{font-family:"Inter Variable";font-style:normal;font-weight:100 900;font-display:swap;src:url('+file('node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2','font/woff2')+')}'+fs.readFileSync("src/app/globals.css","utf8");
-const styles=reset+(fs.readFileSync(base+'/parquet.css','utf8')+fs.readFileSync(base+'/features.css','utf8')).replace(/url\("([^"]+)"\)/g,(_,name)=>'url("'+assets[name]+'")');
+const styles=reset+['parquet.css','features.css','office/office.css','heritage/heritage.css','courtside/courtside.css','desk.css'].map(f=>fs.readFileSync(base+'/'+f,'utf8')).join('\n').replace(/url\("([^"]+)"\)/g,(_,name)=>'url("'+assets[name]+'")');
 const entry=`
 import {createRoot} from "react-dom/client";
 import Layout from "./layout";
@@ -19,8 +19,8 @@ import Article, {generateMetadata as articleMeta} from "./story/[slug]/page";
 const root=createRoot(document.getElementById('root'));
 const title=document.title;
 async function render(){
- const path=location.hash.slice(1).split('/');
- const params={params:Promise.resolve({section:path[2],slug:path[3]})};
+ const path=location.hash.slice(1).split(/[?#]/)[0].split('/');
+ const params={searchParams:Promise.resolve(Object.fromEntries(new URLSearchParams(location.hash.split('?')[1]))),params:Promise.resolve({section:path[2],slug:path[3]})};
  const view=path[2]==="story"?Article:path[2]?Section:Home;
  const child=await view(params);
  const heading=view===Article?await articleMeta(params):view===Section?await sectionMeta(params):null;
@@ -36,7 +36,7 @@ esbuild.build({stdin:{contents:entry,resolveDir:base,loader:'tsx'},write:false,b
  build.onResolve({filter:/\/schedule$/},a=>({path:'schedule',namespace:'adapter'}));
  const files={
  'css':'',
- 'next/navigation':"export function usePathname(){return location.hash.slice(1)||'/celtics'};export function notFound(){location.hash='/celtics';throw Error('Unknown route')}",
+ 'next/navigation':"export function usePathname(){return location.hash.slice(1).split(/[?#]/)[0]||'/celtics'};export function notFound(){location.hash='/celtics';throw Error('Unknown route')}",
  'next/link':'export default function Link({href,...props}){return <a href={"#"+href} {...props} />}',
  'next/image':'export default function Image({unoptimized,priority,fill,src,...props}){return <img src={window.images[src]} style={fill?{position:"absolute",inset:0,height:"100%",width:"100%"}:undefined} {...props}/>}',
  'schedule':"import schedule from './schedule.json';export async function getSeason(){return {...schedule,offline:true}}"

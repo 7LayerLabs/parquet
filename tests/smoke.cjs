@@ -20,10 +20,9 @@ if (!portable) {
 }
 await goto();
 await p.addStyleTag({content:"nextjs-portal{display:none!important}"});
-await click('Next story');await check('.pq h1','Davis');
-await snap('davis');
-await click('Next story');await check('.pq h1','Closing');
-await snap('george');
+await click('Next story');await check('.pq h1','Four Fives');
+await snap('baylor');
+
 await click('Next story');await check('.pq h1','Tatum');
 await click('Save story — The Tatum Effect');
 await p.reload();await p.locator('.cover .save[aria-pressed=true]').waitFor();
@@ -61,9 +60,9 @@ await click("Open navigation");await p.locator('dialog nav').getByText('Rumors')
 await click("Open navigation");await p.locator('dialog nav').getByText('News').click();
 await check('.inside h1','All stories');
 const paths=await p.locator('.tile a').evaluateAll(els=>els.map(el=>el.href));
-assert.equal(paths.length,10);
+assert.equal(paths.length,11);
 for(const href of paths){await p.goto(href);await p.locator('.sources a').first().waitFor();await p.locator('.storyTop img').evaluate(im=>im.decode());await overflow();}
-console.log('PASS mobile nav, schedule, all 10 articles');
+console.log('PASS mobile nav, schedule, all 11 articles');
 await goto();
 for(const width of [320,360,375,390,412,520,701,768,840,841,960,1021,1024,1181,1280,1440,1920,2000]){await p.setViewportSize({width,height:900});await overflow();}
 for (const [width,height] of [[375,667],[844,390],[390,844]]) {

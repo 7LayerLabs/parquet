@@ -10,3 +10,6 @@ next-env.d.ts
 .vercel/
 test-results/
 .DS_Store
+
+.parquet/
+.scout/

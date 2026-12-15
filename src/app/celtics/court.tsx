@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
+import baylorShots from "./baylor-plays.json";
 import final from "./401909456.json";
 import brooklyn from "./401910098.json";
 import washington from "./401910107.json";
@@ -14,21 +15,21 @@ const games = [
   { title:"Washington", id:"401910107", score:"BOS 134 · WAS 103", date:"Dec 14", plays:washington },
 ];
 
-export function ShotChart({ white=false }: {white?: boolean}) {
-  const [match, setMatch] = useState(white ? 2 : 0);
+export function ShotChart({ white=false, baylor=false }: {white?: boolean; baylor?: boolean}) {
+  const [match, setMatch] = useState(white || baylor ? 2 : 0);
   const [passes, setPasses] = useState(false);
   const [selected, setSelected] = useState(0);
   const game=games[match];
-  const plays=(game.plays as Play[]).filter(play=>!!play[4]===passes);
+  const plays=((baylor?baylorShots:game.plays) as Play[]).filter(play=>!!play[4]===passes);
   const [quarter,clock,x,y,to,points,attempt] = plays[selected];
   const makes = plays.filter(p=>p[5]>0).length;
   const total = plays.reduce((sum,p)=>sum+p[5],0);
-  const name = white ? "White" : "Tatum";
+  const name = baylor ? "Scheierman" : white ? "White" : "Tatum";
   const step = (by:number)=>setSelected(n=>(n+by+plays.length)%plays.length);
   return <div className="courtPanel">
     <small>Shot chart · {game.date}</small>
-    <h3>{white ? "Derrick White" : "Jayson Tatum"}</h3>
-    {!white && <div className="switcher">{games.slice(0,2).map((g,i)=>
+    <h3>{baylor?"Baylor Scheierman":white ? "Derrick White" : "Jayson Tatum"}</h3>
+    {!white && !baylor && <div className="switcher">{games.slice(0,2).map((g,i)=>
       <button key={g.id} aria-pressed={match===i} onClick={()=>{setMatch(i);setSelected(0)}}>{g.title}</button>)}</div>}
     <div className="row chartTabs">
       <button aria-pressed={!passes} onClick={()=>{setPasses(false);setSelected(0)}}>Shots</button>

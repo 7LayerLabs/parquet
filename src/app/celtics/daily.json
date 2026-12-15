@@ -1,0 +1,153 @@
+{
+  "day": "2026-12-15",
+  "checked": "2026-12-15T20:37:20.100Z",
+  "record": "18-8",
+  "east": [
+    {
+      "code": "BOS",
+      "team": "Celtics",
+      "rank": 1,
+      "record": "18-8",
+      "back": "-",
+      "streak": "W6"
+    },
+    {
+      "code": "MIA",
+      "team": "Heat",
+      "rank": 2,
+      "record": "17-8",
+      "back": "0.5",
+      "streak": "W3"
+    },
+    {
+      "code": "PHI",
+      "team": "76ers",
+      "rank": 3,
+      "record": "18-9",
+      "back": "0.5",
+      "streak": "L4"
+    },
+    {
+      "code": "ATL",
+      "team": "Hawks",
+      "rank": 4,
+      "record": "15-10",
+      "back": "2.5",
+      "streak": "L1"
+    },
+    {
+      "code": "DET",
+      "team": "Pistons",
+      "rank": 5,
+      "record": "15-10",
+      "back": "2.5",
+      "streak": "L2"
+    },
+    {
+      "code": "ORL",
+      "team": "Magic",
+      "rank": 6,
+      "record": "13-11",
+      "back": "4",
+      "streak": "W2"
+    },
+    {
+      "code": "NY",
+      "team": "Knicks",
+      "rank": 7,
+      "record": "14-12",
+      "back": "4",
+      "streak": "W1"
+    },
+    {
+      "code": "TOR",
+      "team": "Raptors",
+      "rank": 8,
+      "record": "10-15",
+      "back": "7.5",
+      "streak": "L2"
+    },
+    {
+      "code": "CLE",
+      "team": "Cavaliers",
+      "rank": 9,
+      "record": "10-15",
+      "back": "7.5",
+      "streak": "L3"
+    },
+    {
+      "code": "CHI",
+      "team": "Bulls",
+      "rank": 10,
+      "record": "10-15",
+      "back": "7.5",
+      "streak": "L1"
+    },
+    {
+      "code": "IND",
+      "team": "Pacers",
+      "rank": 11,
+      "record": "10-15",
+      "back": "7.5",
+      "streak": "W1"
+    },
+    {
+      "code": "BKN",
+      "team": "Nets",
+      "rank": 12,
+      "record": "9-16",
+      "back": "8.5",
+      "streak": "W1"
+    },
+    {
+      "code": "WSH",
+      "team": "Wizards",
+      "rank": 13,
+      "record": "9-17",
+      "back": "9",
+      "streak": "L2"
+    },
+    {
+      "code": "CHA",
+      "team": "Hornets",
+      "rank": 14,
+      "record": "7-17",
+      "back": "10",
+      "streak": "W2"
+    },
+    {
+      "code": "MIL",
+      "team": "Bucks",
+      "rank": 15,
+      "record": "5-22",
+      "back": "13.5",
+      "streak": "L4"
+    }
+  ],
+  "board": [
+    {
+      "id": "401910115",
+      "date": "2026-12-16T01:00Z",
+      "away": "SA",
+      "home": "CLE"
+    },
+    {
+      "id": "401910116",
+      "date": "2026-12-16T04:00Z",
+      "away": "DEN",
+      "home": "POR"
+    }
+  ],
+  "availability": [
+    {
+      "name": "Payton Pritchard",
+      "updated": "2026-12-15T20:10Z",
+      "status": "probable"
+    },
+    {
+      "name": "Derrick White",
+      "updated": "2026-12-15T20:03Z",
+      "status": "doubtful"
+    }
+  ]
+}

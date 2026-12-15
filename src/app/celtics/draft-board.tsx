@@ -3,6 +3,7 @@
 import { Fragment, useState } from "react";
 import { ChevronDown, Search } from "lucide-react";
 import mock from "./picks.json";
+import { WatchButton } from "./office/mocks";
 
 const options = [
   {
@@ -100,7 +101,7 @@ export function MockBoard() {
               <p>Ranked #{rank} overall. Projected #{previous} on Dec 4.</p></div>
             <div><small>Why here?</small><p>{fit}</p>
               {alternative && <p>Ferry’s next option is {alternative}.</p>}</div>
-            <div><small>What to watch</small><p>{question}</p></div>
+            <div><small>What to watch</small><p>{question}</p><WatchButton id={n}/></div>
           </div>}
         </Fragment>)}
       {!rows.length && <p role="status">No match in either round. Try a school, team or surname.</p>}

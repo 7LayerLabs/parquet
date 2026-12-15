@@ -1,14 +1,15 @@
 "use client";
 
-import { Bookmark, Menu, Search, X, ArrowUpRight } from "lucide-react";
+import { Bookmark, Menu, Search, X, ArrowUpRight, ChevronDown, MessageCircle } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState } from "react";
+import {dateLabel} from "./day";
 import { stories, storyUrl, type Story } from "./stories";
 
-const pages = ["Home", "News", "Rumors", "Draft Room", "Roster", "Analytics", "Schedule"];
-const pageUrl = (name: string) => name === "Home" ? "/celtics" : "/celtics/" + name.toLowerCase().split(" ")[0];
+const pages = ["Home", "News", "Games", "Rumors", "Draft Room", "Roster", "Analytics", "War Room", "Morning Brief", "History", "Culture", "Fans", "Schedule", "Ask Ferry"];
+const pageUrl = (name: string) => name === "Home" ? "/celtics" : "/celtics/" + (name==="War Room"?"war-room":name==="Ask Ferry"?"ferry":name.toLowerCase().split(" ")[0]);
 const key = "parquet.saved";
 const Library = createContext<{saved: string[]; toggle: (slug: string) => void; temporary: boolean}>({
   saved: [], toggle: () => {}, temporary: false,
@@ -79,13 +80,16 @@ export function Header({record, offline}: {record: string; offline: boolean}) {
     <header>
       <div className="wrap bar">
         <Brand />
-        <nav aria-label="Main">{links}</nav>
+        <nav aria-label="Main">{links.slice(0,8)}
+          <button className="moreMenu" aria-label="More sections" onClick={()=>open("menu")}>More <ChevronDown size={15}/></button>
+        </nav>
         <div className="tools">
+          <Link href="/celtics/ferry" className="askLink" aria-label="Ask Ferry"><MessageCircle size={17}/><span>Ask Ferry</span></Link>
           <button onClick={() => open("search")} aria-label="Search stories"><Search /></button>
           <button onClick={() => open("saved")} aria-label="Saved stories"><Bookmark />
             {saved.length > 0 && <i/>}
           </button>
-          <Link className="record" href="/celtics/schedule" title={offline ? "Record on Dec 15, 2026" : "2026–27 season record"}>
+          <Link className="record" href="/celtics/schedule" title={offline ? "Record on "+dateLabel : "2026–27 season record"}>
             <Image unoptimized width={33} height={33} src="/celtics/teams/bos.webp" alt="Boston Celtics" />
             {record.replace("-", "–")}{offline && "*"}
           </Link>
@@ -100,7 +104,7 @@ export function Header({record, offline}: {record: string; offline: boolean}) {
             <h2 id="drawer-heading">{drawer === "search" ? "Search Parquet" : drawer === "saved" ? "Saved stories" : "Menu"}</h2>
             <button className="circle" onClick={() => dialog.current?.close()} aria-label="Close"><X size={20} /></button>
           </div>
-          {drawer === "menu" ? <nav aria-label="Mobile">{links}</nav> :
+          {drawer === "menu" ? <nav aria-label="All sections">{links}</nav> :
             <>
               {drawer === "search" ?
                 <label className="field"><Search size={20}/><input ref={field} type="search" aria-label="Search stories"

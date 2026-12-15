@@ -4,13 +4,14 @@ import { ArrowRight, ArrowUpRight, ChevronLeft, ChevronRight, CalendarDays } fro
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { dateLabel } from "./day";
 import type { Game } from "./schedule";
 
 const east = "America/New_York";
 const date = new Intl.DateTimeFormat("en-US", {timeZone: east, weekday: "short", month: "short", day: "numeric"});
 const time = new Intl.DateTimeFormat("en-US", {timeZone: east, hour: "numeric", minute: "2-digit"});
 const month = new Intl.DateTimeFormat("en-US", {timeZone: east, month: "long", year: "numeric"});
-const gameUrl = (game: Game) => "https://www.espn.com/nba/game/_/gameId/" + game.id;
+const gameUrl = (game: Game) => "/celtics/games?game=" + game.id;
 const gameTime = (g: Game) => time.format(new Date(g.date)) + " ET";
 const gameDate = (g: Game) => date.format(new Date(g.date));
 const logo = (code: string) => "/celtics/teams/" + code.toLowerCase() + ".webp";
@@ -25,7 +26,7 @@ export function ScoreStrip({ games, offline }: {games: Game[]; offline: boolean}
   return <aside className="scoreStrip" aria-label="Celtics schedule">
     <div className="wrap">
       <div className="recent">
-        {previous.map(g => <a href={gameUrl(g)} target="_blank" rel="noreferrer" key={g.id}>
+        {previous.map(g => <Link href={gameUrl(g)} key={g.id}>
           <Image src={logo(g.code)} unoptimized width={30} height={30} alt={g.opponent}/>
           <div>
             <span>{gameDate(g).split(", ")[1]} · {g.home ? "vs" : "at"} {g.code}</span>
@@ -34,11 +35,11 @@ export function ScoreStrip({ games, offline }: {games: Game[]; offline: boolean}
               {g.bos}–{g.opp}
             </>}
           </div>
-        </a>)}
+        </Link>)}
       </div>
       <div className="featuredGame">
         <button disabled={!index} aria-label="Previous game" onClick={() => setIndex(index-1)}><ChevronLeft size={17}/></button>
-        <a className="match" href={gameUrl(game)} target="_blank" rel="noreferrer" aria-live="polite">
+        <Link className="match" href={gameUrl(game)} aria-live="polite">
           <small>{live ? "Live" : done ? "Final" : index===next ? "Next game" : "Upcoming"}</small>
           <div className="matchup">
             <Image src={logo(game.code)} unoptimized width={34} height={34} alt="" />
@@ -47,8 +48,8 @@ export function ScoreStrip({ games, offline }: {games: Game[]; offline: boolean}
               <span>{gameDate(game)} · {done ? game.bos+"–"+game.opp : live ? game.info+" "+game.bos+"–"+game.opp : gameTime(game)}</span>
             </div>
           </div>
-          <div className="network">{game.venue}<span>{offline ? "As of Dec 15" : game.broadcast || (game.home ? "Home" : "Away")}</span></div>
-        </a>
+          <div className="network">{game.venue}<span>{offline ? "Saved · "+dateLabel : game.broadcast || (game.home ? "Home" : "Away")}</span></div>
+        </Link>
         <button disabled={index===games.length-1} aria-label="Next game" onClick={() => setIndex(index+1)}><ChevronRight size={17}/></button>
       </div>
       <Link className="more" href="/celtics/schedule">Full schedule <ArrowRight size={15}/></Link>
@@ -71,7 +72,7 @@ export function GameCard({ games, offline }: { games: Game[]; offline: boolean }
           <button disabled={index === games.length-1} aria-label="Next game" onClick={() => setIndex(index+1)}><ChevronRight size={19}/></button>
         </div>
       </div>
-      <a className="match" href={gameUrl(game)} target="_blank" rel="noreferrer" aria-live="polite">
+      <Link className="match" href={gameUrl(game)} aria-live="polite">
         <div className="matchup">
           <div><Image src={logo("bos")} unoptimized width={66} height={66} alt="" />Celtics</div>
           <em>{done || live ? game.bos + "–" + game.opp : game.home ? "VS" : "@"}</em>
@@ -79,8 +80,8 @@ export function GameCard({ games, offline }: { games: Game[]; offline: boolean }
         </div>
         <strong>{gameDate(game)}{!done && " · " + (live ? game.info : gameTime(game))}</strong>
         <span>{game.venue}{game.broadcast && !done && " · " + game.broadcast}</span>
-      </a>
-      {offline && <p>Schedule as of Dec 15, 2026</p>}
+      </Link>
+      {offline && <p>Schedule as of {dateLabel}</p>}
       <Link className="more" href="/celtics/schedule">Full schedule <ArrowRight size={16} /></Link>
     </aside>
   );
@@ -96,14 +97,14 @@ export function Schedule({games}: {games: Game[]}) {
     </div>
     <h2>{selected}</h2>
     {games.filter(g => month.format(new Date(g.date)) === selected).map(g => (
-      <a href={gameUrl(g)} target="_blank" rel="noreferrer" className="fixture" key={g.id}>
+      <Link href={gameUrl(g)} className="fixture" key={g.id}>
         <span>{gameDate(g)}</span>
         <div><Image src={logo(g.code)} unoptimized width={40} height={40} alt=""/>{g.home ? "vs" : "@"} {g.opponent}</div>
         <span>{g.venue}{g.cup ? " · Cup final" : g.broadcast && " · " + g.broadcast}</span>
         <strong>{g.status === "post" ? <><b className={g.bos > g.opp ? "win" : ""}>{g.bos > g.opp ? "W" : "L"}</b> {g.bos}–{g.opp}</> :
           g.status === "in" ? g.info + " · " + g.bos + "–" + g.opp : gameTime(g)}</strong>
         <ArrowUpRight size={17}/>
-      </a>
+      </Link>
     ))}
   </>;
 }
@@ -146,10 +147,10 @@ export function TeamForm({games, offline}: {games: Game[]; offline: boolean}) {
       </button>)}
     </div>
     <div className="row">
-      <p>Regular season · Select a bar for the score{offline && " · Dec 15 snapshot"}</p>
-      <a className="more" href={gameUrl(current)} target="_blank" rel="noreferrer" aria-live="polite">
+      <p>Regular season · Select a bar for the score{offline && " · Saved "+dateLabel}</p>
+      <Link className="more" href={gameUrl(current)} aria-live="polite">
         {gameDate(current)} · BOS {current.bos}–{current.opp} {current.code} <ArrowUpRight size={15}/>
-      </a>
+      </Link>
     </div>
   </section>;
 }
