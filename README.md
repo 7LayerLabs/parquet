@@ -1,5 +1,9 @@
 # Parquet
 
+**[Pick up here on another computer — game highlights and Ferry’s Film Room](NEXT.md)**
+
+The handoff includes setup, the first play to look for, the source videos and the remaining work.
+
 Independent Boston Celtics coverage built with Next.js, React and TypeScript. The homepage rotates between The Tatum Effect and Four Fives for No. 55. Both features connect the story to shot and assist locations with a quarter, game clock and source for each play.
 
 [![Four Fives for No. 55](public/celtics/four-fives-for-55.png)](public/celtics/four-fives-for-55.png)
