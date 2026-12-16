@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-15",
-  "checked": "2026-12-15T20:37:20.100Z",
+  "day": "2026-12-16",
+  "checked": "2026-12-16T12:00:46.471Z",
   "record": "18-8",
   "east": [
     {
@@ -68,17 +68,9 @@
       "streak": "L2"
     },
     {
-      "code": "CLE",
-      "team": "Cavaliers",
-      "rank": 9,
-      "record": "10-15",
-      "back": "7.5",
-      "streak": "L3"
-    },
-    {
       "code": "CHI",
       "team": "Bulls",
-      "rank": 10,
+      "rank": 9,
       "record": "10-15",
       "back": "7.5",
       "streak": "L1"
@@ -86,10 +78,18 @@
     {
       "code": "IND",
       "team": "Pacers",
-      "rank": 11,
+      "rank": 10,
       "record": "10-15",
       "back": "7.5",
       "streak": "W1"
+    },
+    {
+      "code": "CLE",
+      "team": "Cavaliers",
+      "rank": 11,
+      "record": "10-16",
+      "back": "8",
+      "streak": "L4"
     },
     {
       "code": "BKN",
@@ -126,16 +126,82 @@
   ],
   "board": [
     {
-      "id": "401910115",
-      "date": "2026-12-16T01:00Z",
-      "away": "SA",
-      "home": "CLE"
+      "id": "401910117",
+      "date": "2026-12-17T00:00Z",
+      "away": "WSH",
+      "home": "BOS"
     },
     {
-      "id": "401910116",
-      "date": "2026-12-16T04:00Z",
-      "away": "DEN",
-      "home": "POR"
+      "id": "401910118",
+      "date": "2026-12-17T00:00Z",
+      "away": "LAC",
+      "home": "CHA"
+    },
+    {
+      "id": "401910119",
+      "date": "2026-12-17T00:00Z",
+      "away": "PHX",
+      "home": "DET"
+    },
+    {
+      "id": "401910120",
+      "date": "2026-12-17T00:00Z",
+      "away": "GS",
+      "home": "IND"
+    },
+    {
+      "id": "401910121",
+      "date": "2026-12-17T00:00Z",
+      "away": "CLE",
+      "home": "ORL"
+    },
+    {
+      "id": "401910122",
+      "date": "2026-12-17T00:30Z",
+      "away": "DAL",
+      "home": "BKN"
+    },
+    {
+      "id": "401910123",
+      "date": "2026-12-17T00:30Z",
+      "away": "SA",
+      "home": "TOR"
+    },
+    {
+      "id": "401910124",
+      "date": "2026-12-17T01:00Z",
+      "away": "UTAH",
+      "home": "CHI"
+    },
+    {
+      "id": "401910125",
+      "date": "2026-12-17T01:00Z",
+      "away": "MIA",
+      "home": "MEM"
+    },
+    {
+      "id": "401910126",
+      "date": "2026-12-17T01:00Z",
+      "away": "NY",
+      "home": "NO"
+    },
+    {
+      "id": "401910127",
+      "date": "2026-12-17T01:00Z",
+      "away": "SAC",
+      "home": "OKC"
+    },
+    {
+      "id": "401910128",
+      "date": "2026-12-17T01:30Z",
+      "away": "MIL",
+      "home": "HOU"
+    },
+    {
+      "id": "401910129",
+      "date": "2026-12-17T02:30Z",
+      "away": "LAL",
+      "home": "MIN"
     }
   ],
   "availability": [
