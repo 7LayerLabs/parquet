@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-16",
-  "title": "Four misses, five points",
-  "debate": 3,
+  "date": "2026-12-18",
+  "title": "One second from steal to three",
+  "debate": 2,
   "notes": [
     {
-      "label": "The first two trips",
-      "text": "Boston missed twice on its first trip Monday. Jordan Walsh hit a three. Two more misses on the next trip, then a Walsh tip-in. When the Wizards return to the Garden at 7 tonight, watch who boxes out Neemias Queta. He grabbed an offensive rebound on both trips.",
-      "source": "NBA play-by-play",
-      "href": "https://statsdmz.nba.com/pdfs/20261214/20261214_WASBOS_book.pdf#page=9"
+      "label": "Watch Conley",
+      "text": "Start the replay with Jayson Tatum's miss. Boston trailed Washington 114-112 on Wednesday when Mike Conley picked off a Trae Young pass. One second later, Tatum buried a 27-footer off Conley's feed. The Wizards never scored again. Boston won 119-114.",
+      "source": "Basketball Reference play-by-play",
+      "href": "https://www.basketball-reference.com/boxscores/pbp/202612160BOS.html"
     },
     {
-      "label": "The backcourt",
-      "text": "The NBA’s 7 a.m. report lists Derrick White as doubtful for rest and Payton Pritchard as probable for personal reasons. If White sits, who gets the first turn running the offense? Two-way players Dillon Mitchell and Amari Williams are out on G League duty.",
+      "label": "Utah at the Garden",
+      "text": "Boston goes for its eighth straight regular-season win at 7:30 tonight. The Jazz rank 28th in turnover percentage. Watch the first time Utah runs a high screen. Does Boston bring two defenders up to make the ballhandler throw a long pass?",
+      "source": "Eric Spyropoulos, Utah Jazz",
+      "href": "https://www.nba.com/jazz/news/preview-utah-jazz-continue-road-trip-against-boston-celtics"
+    },
+    {
+      "label": "Who's available",
+      "text": "The NBA's 7 a.m. report lists Payton Pritchard (personal reasons) and Baylor Scheierman (rest) as questionable against Utah. Chris Cenac Jr. is out on G League assignment. Two-way players Devin Carter, Dillon Mitchell and Amari Williams are also out.",
       "source": "NBA injury report",
-      "href": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00AM.pdf#page=3"
+      "href": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_00AM.pdf#page=4"
     },
     {
-      "label": "Back in Boston",
-      "text": "Brockton’s AJ Dybantsa went into halftime Monday without a point. He scored 10 of his 15 in the third quarter. Does Washington run something for him right away this time, or can Boston make him wait again?",
-      "source": "Tom Westerholm, Boston.com",
-      "href": "https://www.boston.com/sports/boston-celtics/2026/12/14/baylor-scheierman-does-everything-as-celtics-blowout-wizards-start-to-finish-7-takeaways/"
-    },
-    {
-      "label": "Up in Maine",
-      "text": "There’s a second Celtics tip at 7 tonight. Maine hosts Raptors 905 at the Portland Expo. Keep an eye on Hayden Gray, who paired 16 points with 12 assists in Saturday’s 107–99 win over Greensboro.",
-      "source": "Maine Celtics",
-      "href": "https://maine.gleague.nba.com/news/game-recap-121226"
+      "label": "Nine of eleven",
+      "text": "Caleb Grill hit nine threes Wednesday in Portland. The rest of the Maine Celtics made two. Grill's 31 points helped Maine beat Raptors 905 by 22, clinching a spot in the Winter Showcase tournament.",
+      "source": "Calvin Christoforo, Maine Celtics",
+      "href": "https://maine.gleague.nba.com/news/game-recap-121626"
     },
     {
       "label": "Around Boston",
-      "text": "What do you do when a classmate gets bullied? In the Celtics’ Playbook Initiative, high schoolers help middle schoolers practice how to step in. Seven schools joined in 2025–26, including schools in Dorchester and Mattapan.",
-      "source": "Celtics Shamrock Foundation",
-      "href": "https://cdn.nba.com/teams/uploads/sites/1610612738/2026/11/2025-26-Shamrock-Foundation_ImpactReport.pdf#page=13"
+      "text": "Jayson Tatum sat down for a long game of Connect Four at Boston Children's Hospital last month. The Celtics visited more than 40 patients. In one room, the players asked a kid for advice to take back to the locker room.",
+      "source": "Noa Dalzell, CelticsBlog",
+      "href": "https://www.celticsblog.com/boston-celtics-news/150563/celtics-childrens-hospital-visits"
     }
   ]
 }
