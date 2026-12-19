@@ -1,61 +1,61 @@
 {
-  "day": "2026-12-18",
-  "checked": "2026-12-18T12:00:37.558Z",
-  "record": "19-8",
+  "day": "2026-12-19",
+  "checked": "2026-12-19T12:00:48.149Z",
+  "record": "20-8",
   "east": [
     {
       "code": "BOS",
       "team": "Celtics",
       "rank": 1,
-      "record": "19-8",
+      "record": "20-8",
       "back": "-",
-      "streak": "W7"
+      "streak": "W8"
     },
     {
       "code": "PHI",
       "team": "76ers",
       "rank": 2,
       "record": "19-9",
-      "back": "0.5",
+      "back": "1",
       "streak": "W1"
     },
     {
       "code": "MIA",
       "team": "Heat",
       "rank": 3,
-      "record": "17-9",
+      "record": "18-9",
       "back": "1.5",
-      "streak": "L1"
+      "streak": "W1"
     },
     {
       "code": "ATL",
       "team": "Hawks",
       "rank": 4,
       "record": "16-10",
-      "back": "2.5",
+      "back": "3",
       "streak": "W1"
     },
     {
       "code": "DET",
       "team": "Pistons",
       "rank": 5,
-      "record": "15-11",
+      "record": "16-11",
       "back": "3.5",
-      "streak": "L3"
-    },
-    {
-      "code": "NY",
-      "team": "Knicks",
-      "rank": 6,
-      "record": "15-12",
-      "back": "4",
-      "streak": "W2"
+      "streak": "W1"
     },
     {
       "code": "ORL",
       "team": "Magic",
+      "rank": 6,
+      "record": "14-12",
+      "back": "5",
+      "streak": "W1"
+    },
+    {
+      "code": "NY",
+      "team": "Knicks",
       "rank": 7,
-      "record": "13-12",
+      "record": "15-13",
       "back": "5",
       "streak": "L1"
     },
@@ -63,16 +63,16 @@
       "code": "CHI",
       "team": "Bulls",
       "rank": 8,
-      "record": "11-15",
+      "record": "12-15",
       "back": "7.5",
-      "streak": "W1"
+      "streak": "W2"
     },
     {
-      "code": "CLE",
-      "team": "Cavaliers",
+      "code": "TOR",
+      "team": "Raptors",
       "rank": 9,
       "record": "11-16",
-      "back": "8",
+      "back": "8.5",
       "streak": "W1"
     },
     {
@@ -80,134 +80,86 @@
       "team": "Pacers",
       "rank": 10,
       "record": "11-16",
-      "back": "8",
+      "back": "8.5",
       "streak": "L1"
     },
     {
-      "code": "TOR",
-      "team": "Raptors",
+      "code": "CLE",
+      "team": "Cavaliers",
       "rank": 11,
-      "record": "10-16",
-      "back": "8.5",
-      "streak": "L3"
-    },
-    {
-      "code": "BKN",
-      "team": "Nets",
-      "rank": 12,
-      "record": "9-17",
-      "back": "9.5",
+      "record": "11-17",
+      "back": "9",
       "streak": "L1"
     },
     {
       "code": "WSH",
       "team": "Wizards",
-      "rank": 13,
-      "record": "9-18",
+      "rank": 12,
+      "record": "10-18",
       "back": "10",
-      "streak": "L3"
+      "streak": "W1"
     },
     {
       "code": "CHA",
       "team": "Hornets",
-      "rank": 14,
-      "record": "8-17",
+      "rank": 13,
+      "record": "9-17",
       "back": "10",
-      "streak": "W3"
+      "streak": "W4"
+    },
+    {
+      "code": "BKN",
+      "team": "Nets",
+      "rank": 14,
+      "record": "9-18",
+      "back": "10.5",
+      "streak": "L2"
     },
     {
       "code": "MIL",
       "team": "Bucks",
       "rank": 15,
-      "record": "5-23",
-      "back": "14.5",
-      "streak": "L5"
+      "record": "5-24",
+      "back": "15.5",
+      "streak": "L6"
     }
   ],
   "board": [
     {
-      "id": "401910133",
-      "date": "2026-12-19T00:00Z",
-      "away": "OKC",
+      "id": "401910145",
+      "date": "2026-12-19T23:00Z",
+      "away": "POR",
       "home": "CHA"
     },
     {
-      "id": "401910135",
-      "date": "2026-12-19T00:00Z",
-      "away": "NY",
-      "home": "WSH"
-    },
-    {
-      "id": "401910139",
-      "date": "2026-12-19T00:00Z",
-      "away": "GS",
-      "home": "TOR"
-    },
-    {
-      "id": "401910136",
-      "date": "2026-12-19T00:30Z",
-      "away": "UTAH",
-      "home": "BOS"
-    },
-    {
-      "id": "401910137",
-      "date": "2026-12-19T00:30Z",
+      "id": "401910146",
+      "date": "2026-12-20T00:00Z",
       "away": "ORL",
-      "home": "BKN"
+      "home": "ATL"
     },
     {
-      "id": "401910138",
-      "date": "2026-12-19T00:30Z",
-      "away": "CLE",
-      "home": "DET"
-    },
-    {
-      "id": "401910134",
-      "date": "2026-12-19T01:00Z",
-      "away": "LAC",
-      "home": "MIA"
-    },
-    {
-      "id": "401910140",
-      "date": "2026-12-19T01:00Z",
-      "away": "HOU",
-      "home": "MEM"
-    },
-    {
-      "id": "401910141",
-      "date": "2026-12-19T01:00Z",
-      "away": "PHX",
-      "home": "MIL"
-    },
-    {
-      "id": "401910142",
-      "date": "2026-12-19T01:00Z",
-      "away": "LAL",
-      "home": "MIN"
-    },
-    {
-      "id": "401910143",
-      "date": "2026-12-19T01:00Z",
-      "away": "SAC",
-      "home": "NO"
-    },
-    {
-      "id": "401910144",
-      "date": "2026-12-19T01:00Z",
+      "id": "401910147",
+      "date": "2026-12-20T01:00Z",
       "away": "CHI",
-      "home": "SA"
+      "home": "DAL"
+    },
+    {
+      "id": "401910148",
+      "date": "2026-12-20T02:00Z",
+      "away": "LAL",
+      "home": "DEN"
     }
   ],
   "availability": [
     {
       "name": "Baylor Scheierman",
-      "updated": "2026-12-17T22:17Z",
-      "status": "questionable"
+      "updated": "2026-12-19T04:58Z",
+      "status": "Day-To-Day"
     },
     {
-      "name": "Payton Pritchard",
-      "updated": "2026-12-17T22:14Z",
-      "status": "questionable"
+      "name": "Neemias Queta",
+      "updated": "2026-12-19T02:35Z",
+      "status": "Day-To-Day"
     }
   ]
 }
