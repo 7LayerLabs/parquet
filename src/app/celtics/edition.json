@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-19",
-  "title": "The miss that set up Tatum",
-  "debate": 3,
+  "date": "2026-12-20",
+  "title": "Pritchard got to 20 before he hit a three",
+  "debate": 2,
   "notes": [
     {
-      "label": "Follow Hugo",
-      "text": "With 1:30 left in the first quarter Friday, Hugo González chased down his own missed three. Nine seconds later, Jayson Tatum tied it at 23. González then blocked Keyonte George and buried a three off Tatum’s pass with two seconds left. That capped a 13–0 run in Boston’s 144–129 win over Utah.",
-      "source": "NBA play-by-play",
+      "label": "Inside the arc",
+      "text": "Payton Pritchard scored his first 20 points on twos in Boston's 117-103 win in Detroit on Dec. 5. He went 10-for-12 inside the arc and finally hit a three with 4:11 left. Tonight, watch Detroit's big man. If he hangs back near the rim, can Pritchard get to that little pull-up again?",
+      "source": "NBA play-by-play, Boston at Detroit",
+      "href": "https://www.nba.com/game/bos-vs-det-0022601201/play-by-play"
+    },
+    {
+      "label": "At center",
+      "text": "For tonight's 8 p.m. ET tip, the NBA's 7 a.m. report lists Neemias Queta (bruised right knee) and Detroit's Jalen Duren (right hamstring) as questionable. Cade Cunningham is out. If neither big can go, which team wins the offensive glass?",
+      "source": "NBA injury report, page 5",
+      "href": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_00AM.pdf#page=5"
+    },
+    {
+      "label": "Return the favor",
+      "text": "With 9:48 left Friday against Utah, Luka Garza set up a Pritchard pull-up. On Boston's next trip, Pritchard fed Garza for a driving layup. The Celtics were up 31 after each basket. I'd like to see those two trade jobs in a close game.",
+      "source": "NBA play-by-play, Utah at Boston",
       "href": "https://www.nba.com/game/uta-vs-bos-0022600387/play-by-play"
     },
     {
-      "label": "29 more shots",
-      "text": "The Celtics hit 28 threes Friday. They also took 29 more shots from the floor than Utah, 104 to 75. Mitchell Robinson matched the Jazz all by himself with four offensive rebounds. On the next corner three, watch which wing crashes the glass.",
-      "source": "Taylor Snow, Boston Celtics",
-      "href": "https://www.nba.com/celtics/news/game-recap-keys-20261218-utabos"
+      "label": "Maine moves on",
+      "text": "Devin Carter put up 37 points and 10 rebounds in Maine's 105-93 win over Osceola on Saturday. Chris Cenac Jr. grabbed 14 boards to go with his 14 points. Set a lunch reminder for Monday. Maine plays its Winter Showcase semifinal at noon ET.",
+      "source": "Shelby Bumgarner, Maine Celtics",
+      "href": "https://maine.gleague.nba.com/news/game-recap-121926"
     },
     {
-      "label": "Queta’s knee",
-      "text": "Neemias Queta left Friday’s game with a bruised right knee. Joe Mazzulla had no further update afterward. If Queta has to sit, who gets the first call at center, Mitchell Robinson or Luka Garza?",
-      "source": "Noa Dalzell, CelticsBlog",
-      "href": "https://www.celticsblog.com/boston-celtics-news/152774/celtics-provide-neemias-queta-injury-update"
-    },
-    {
-      "label": "Maine on TV",
-      "text": "Boston assigned rookie Chris Cenac Jr. to Maine for the Winter Showcase. He’s had three double-doubles in four games with Maine. Catch the single-elimination quarterfinal against the Osceola Magic today at 3 p.m. ET on NBA TV.",
-      "source": "Evans Boston, Maine Celtics",
-      "href": "https://maine.gleague.nba.com/news/cenac-assigned-121826"
-    },
-    {
-      "label": "Around Boston",
-      "text": "Who keeps the gym open after school in your neighborhood? The Celtics honor local people on the parquet at home games through Heroes Among Us. If someone came to mind, the team’s page has the nomination form and rules.",
-      "source": "Boston Celtics",
-      "href": "https://www.nba.com/celtics/community/heroes-among-us"
+      "label": "Seats to share",
+      "text": "Can't make it to the Garden tonight? Celtics season ticket members can donate seats to a local mentor and mentee through Shamrock Dreams. Use Account Manager in a web browser. The eight-hour cutoff puts tonight's deadline at noon ET.",
+      "source": "Boston Celtics, Shamrock Dreams",
+      "href": "https://www.nba.com/celtics/community/shamrock-dreams"
     }
   ]
 }
