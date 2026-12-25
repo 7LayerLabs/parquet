@@ -1,5 +1,5 @@
 {
-  "record": "21-8",
+  "record": "22-8",
   "games": [
     {"id":"401909088","date":"2026-10-20T19:00Z","code":"DET","opponent":"Pistons","home":false,"venue":"Little Caesars Arena","broadcast":"NBC","cup":false,"status":"post","info":"","bos":113,"opp":121},
     {"id":"401909095","date":"2026-10-23T23:00Z","code":"NY","opponent":"Knicks","home":true,"venue":"TD Garden","broadcast":"","cup":false,"status":"post","info":"","bos":107,"opp":103},
@@ -31,7 +31,7 @@
     {"id":"401910117","date":"2026-12-17T00:00Z","code":"WSH","opponent":"Wizards","home":true,"venue":"TD Garden","broadcast":"ESPN","cup":false,"status":"post","info":"","bos":119,"opp":114},
     {"id":"401910136","date":"2026-12-19T00:30Z","code":"UTAH","opponent":"Jazz","home":true,"venue":"TD Garden","broadcast":"","cup":false,"status":"post","info":"","bos":144,"opp":129},
     {"id":"401910156","date":"2026-12-21T01:00Z","code":"DET","opponent":"Pistons","home":true,"venue":"TD Garden","broadcast":"","cup":false,"status":"post","info":"","bos":118,"opp":115},
-    {"id":"401910175","date":"2026-12-24T00:30Z","code":"POR","opponent":"Trail Blazers","home":true,"venue":"TD Garden","broadcast":"","cup":false,"status":"pre","info":"","bos":0,"opp":0},
+    {"id":"401910175","date":"2026-12-24T00:30Z","code":"POR","opponent":"Trail Blazers","home":true,"venue":"TD Garden","broadcast":"","cup":false,"status":"post","info":"","bos":107,"opp":104},
     {"id":"401909098","date":"2026-12-25T19:30Z","code":"MIA","opponent":"Heat","home":true,"venue":"TD Garden","broadcast":"ABC","cup":false,"status":"pre","info":"","bos":0,"opp":0},
     {"id":"401910208","date":"2026-12-29T01:00Z","code":"CLE","opponent":"Cavaliers","home":true,"venue":"TD Garden","broadcast":"NBC","cup":false,"status":"pre","info":"","bos":0,"opp":0},
     {"id":"401910222","date":"2026-12-31T01:00Z","code":"CHI","opponent":"Bulls","home":false,"venue":"United Center","broadcast":"","cup":false,"status":"pre","info":"","bos":0,"opp":0},
