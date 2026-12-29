@@ -1,22 +1,22 @@
 {
-  "day": "2026-12-28",
-  "checked": "2026-12-28T12:00:38.707Z",
-  "record": "23-8",
+  "day": "2026-12-29",
+  "checked": "2026-12-29T12:00:38.096Z",
+  "record": "24-8",
   "east": [
     {
       "code": "BOS",
       "team": "Celtics",
       "rank": 1,
-      "record": "23-8",
+      "record": "24-8",
       "back": "-",
-      "streak": "W11"
+      "streak": "W12"
     },
     {
       "code": "PHI",
       "team": "76ers",
       "rank": 2,
       "record": "21-11",
-      "back": "2.5",
+      "back": "3",
       "streak": "W2"
     },
     {
@@ -24,7 +24,7 @@
       "team": "Heat",
       "rank": 3,
       "record": "20-12",
-      "back": "3.5",
+      "back": "4",
       "streak": "L3"
     },
     {
@@ -32,7 +32,7 @@
       "team": "Pistons",
       "rank": 4,
       "record": "19-13",
-      "back": "4.5",
+      "back": "5",
       "streak": "W2"
     },
     {
@@ -40,7 +40,7 @@
       "team": "Hawks",
       "rank": 5,
       "record": "18-13",
-      "back": "5",
+      "back": "5.5",
       "streak": "L2"
     },
     {
@@ -48,7 +48,7 @@
       "team": "Magic",
       "rank": 6,
       "record": "17-14",
-      "back": "6",
+      "back": "6.5",
       "streak": "W2"
     },
     {
@@ -56,23 +56,23 @@
       "team": "Knicks",
       "rank": 7,
       "record": "16-16",
-      "back": "7.5",
+      "back": "8",
       "streak": "W1"
     },
     {
       "code": "CLE",
       "team": "Cavaliers",
       "rank": 8,
-      "record": "15-17",
-      "back": "8.5",
-      "streak": "W4"
+      "record": "15-18",
+      "back": "9.5",
+      "streak": "L1"
     },
     {
       "code": "IND",
       "team": "Pacers",
       "rank": 9,
       "record": "14-18",
-      "back": "9.5",
+      "back": "10",
       "streak": "L1"
     },
     {
@@ -80,7 +80,7 @@
       "team": "Bulls",
       "rank": 10,
       "record": "13-18",
-      "back": "10",
+      "back": "10.5",
       "streak": "L1"
     },
     {
@@ -88,23 +88,23 @@
       "team": "Hornets",
       "rank": 11,
       "record": "13-18",
-      "back": "10",
+      "back": "10.5",
       "streak": "W4"
     },
     {
       "code": "TOR",
       "team": "Raptors",
       "rank": 12,
-      "record": "12-19",
+      "record": "13-19",
       "back": "11",
-      "streak": "L3"
+      "streak": "W1"
     },
     {
       "code": "BKN",
       "team": "Nets",
       "rank": 13,
       "record": "12-20",
-      "back": "11.5",
+      "back": "12",
       "streak": "L1"
     },
     {
@@ -112,7 +112,7 @@
       "team": "Wizards",
       "rank": 14,
       "record": "12-21",
-      "back": "12",
+      "back": "12.5",
       "streak": "L1"
     },
     {
@@ -120,51 +120,71 @@
       "team": "Bucks",
       "rank": 15,
       "record": "5-28",
-      "back": "19",
+      "back": "19.5",
       "streak": "L10"
     }
   ],
   "board": [
     {
-      "id": "401910207",
-      "date": "2026-12-29T00:30Z",
-      "away": "NO",
-      "home": "TOR"
+      "id": "401910211",
+      "date": "2026-12-30T00:00Z",
+      "away": "CHI",
+      "home": "ATL"
     },
     {
-      "id": "401910208",
-      "date": "2026-12-29T01:00Z",
-      "away": "CLE",
-      "home": "BOS"
+      "id": "401910212",
+      "date": "2026-12-30T00:00Z",
+      "away": "ORL",
+      "home": "CHA"
     },
     {
-      "id": "401910209",
-      "date": "2026-12-29T02:00Z",
-      "away": "GS",
-      "home": "PHX"
+      "id": "401910213",
+      "date": "2026-12-30T00:00Z",
+      "away": "LAC",
+      "home": "IND"
     },
     {
-      "id": "401910210",
-      "date": "2026-12-29T03:30Z",
-      "away": "MIN",
-      "home": "DEN"
+      "id": "401910214",
+      "date": "2026-12-30T01:00Z",
+      "away": "MIA",
+      "home": "DAL"
+    },
+    {
+      "id": "401910215",
+      "date": "2026-12-30T01:00Z",
+      "away": "SA",
+      "home": "MEM"
+    },
+    {
+      "id": "401910216",
+      "date": "2026-12-30T01:00Z",
+      "away": "MIL",
+      "home": "OKC"
+    },
+    {
+      "id": "401910217",
+      "date": "2026-12-30T03:00Z",
+      "away": "BKN",
+      "home": "POR"
+    },
+    {
+      "id": "401910218",
+      "date": "2026-12-30T03:00Z",
+      "away": "PHI",
+      "home": "SAC"
+    },
+    {
+      "id": "401910219",
+      "date": "2026-12-30T03:30Z",
+      "away": "HOU",
+      "home": "LAL"
     }
   ],
   "availability": [
     {
-      "name": "Chris Cenac Jr.",
-      "updated": "2026-12-28T12:00Z",
-      "status": "questionable (G League)"
-    },
-    {
-      "name": "Dillon Mitchell",
-      "updated": "2026-12-28T12:00Z",
-      "status": "questionable (G League)"
-    },
-    {
-      "name": "Amari Williams",
-      "updated": "2026-12-28T12:00Z",
-      "status": "questionable (G League)"
+      "name": "Boston's Dec. 30 report",
+      "updated": "2026-12-29T12:00Z",
+      "status": "not yet submitted"
     }
   ]
 }
